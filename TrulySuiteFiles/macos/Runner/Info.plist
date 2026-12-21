@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIconFile</key>
+	<string></string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>$(PRODUCT_COPYRIGHT)</string>
+	<key>NSMainNibFile</key>
+	<string>MainMenu</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<!-- The Mac version (the user asked, 2026-11-12). -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>The Photo Filer goes through your photos and videos so you can file, keep or delete them.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Files &amp; Photos by Truly Suite shows and tidies the files on your Desktop.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Files &amp; Photos by Truly Suite shows and tidies the files in your Documents.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Files &amp; Photos by Truly Suite shows and tidies the files in your Downloads.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Files &amp; Photos by Truly Suite shows and tidies the files on your other drives.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Files &amp; Photos by Truly Suite shows and tidies the files on network drives.</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>

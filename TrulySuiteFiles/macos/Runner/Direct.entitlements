@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The download from trulysuite.com (the user chose both, 2026-11-12):
+     not sandboxed, so it browses the whole disk like Finder (macOS still
+     asks once for Desktop, Documents, Downloads and other drives; the rest,
+     such as other apps' data, only with Full Disk Access, which the user
+     turns on in System Settings). Hardened runtime and notarized; the
+     Photos library for the Photo Filer. The build copies this over
+     Release.entitlements (files_apple.yml). -->
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+	<key>com.apple.security.personal-information.photos-library</key>
+	<true/>
+</dict>
+</plist>
