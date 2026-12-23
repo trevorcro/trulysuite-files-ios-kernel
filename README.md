@@ -1,6 +1,6 @@
-# Files & Photos by Truly Suite — iOS and macOS build repository
+# Files & Photos by Truly Suite — iOS build repository
 
-This repository exists solely to build the Files & Photos by Truly Suite iOS and macOS application on a
+This repository exists solely to build the Files & Photos by Truly Suite iOS application on a
 hosted build service. It is not an open-source project.
 
 All rights reserved. See [LICENSE.txt](LICENSE.txt). No right to use,
